@@ -1,0 +1,56 @@
+project:
+  name: loan_default
+  run_date: 2026-03-19
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  output: data/output
+
+files:
+  customer: customer.csv
+  loan: loan.csv
+  payment: payment.csv
+  collateral: collateral.csv
+  credit_bureau: credit_bureau.csv
+  cam: cam.csv
+
+validation:
+  allowed_loan_status:
+    - ACTIVE
+    - DELINQUENT
+    - CLOSED
+    - DEFAULTED
+  fail_on_error: false
+
+features:
+  dpd_lookback_months: 12
+  missed_payment_lookback_months: 6
+
+conditions:
+  C001: "Updated financial statements required"
+  C002: "Collateral appraisal required"
+  C003: "Environmental compliance certificate needed"
+  C004: "Board resolution required"
+  C005: "Insurance proof required"
+
+# Removed old strict-mode block:
+# underwriting_required_conditions: [...]
+
+underwriting_rules:
+  TERM:
+    required_conditions:
+      - C001
+      - C002
+      - C003
+
+  REVOLVER:
+    required_conditions:
+      - C001
+      - C004
+
+  SHORT_TERM_RENEWAL:
+    required_conditions:
+      - C001
+      - C002
+      - C003

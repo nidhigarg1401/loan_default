@@ -1,0 +1,119 @@
+# ----------------------
+
+# Python
+
+# ----------------------
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ----------------------
+
+# Virtual Environment
+
+# ----------------------
+
+venv/
+.venv/
+env/
+
+# ----------------------
+
+# Jupyter Notebook
+
+# ----------------------
+
+.ipynb_checkpoints/
+
+# ----------------------
+
+# Logs
+
+# ----------------------
+
+logs/
+*.log
+
+# ----------------------
+
+# Data (DO NOT TRACK)
+
+# ----------------------
+
+data/raw/
+data/processed/
+data/output/
+
+# Optional: if ALL data should be ignored
+
+# data/
+
+# ----------------------
+
+# Output artifacts
+
+# ----------------------
+
+output/
+
+# ----------------------
+
+# Parquet / large files
+
+# ----------------------
+
+*.parquet
+*.feather
+
+# ----------------------
+
+# Environment / Secrets
+
+# ----------------------
+
+.env
+*.env
+config/*.local.yaml
+
+# ----------------------
+
+# OS / Editor files
+
+# ----------------------
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ----------------------
+
+# Testing / coverage
+
+# ----------------------
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ----------------------
+
+# Build / packaging
+
+# ----------------------
+
+dist/
+build/
+*.egg-info/
+
+# ----------------------
+
+# Misc
+
+# ----------------------
+
+*.tmp
+*.bak
+*.swp
